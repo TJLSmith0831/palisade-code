@@ -49,7 +49,7 @@ notify-debouncer-full = "0.7.0"
 agent-client-protocol = { version = "2.2", features = ["unstable_session_compaction"] }
 ureq = { version = "2", features = ["json"] }
 tokio = { version = "1", features = ["rt", "macros", "io-util"] }
-gix = "0.86"
+gix = "0.90"
 # Database viewer/editor: `any` picks the concrete driver per connection URL at
 # runtime, so one binary speaks both Postgres and SQLite.
 sqlx = { version = "0.8", default-features = false, features = [
